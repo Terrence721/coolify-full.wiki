@@ -1,1 +1,0 @@
-This designed for professional use only
