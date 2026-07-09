@@ -1,4 +1,5 @@
 StartDragonfly
+
 StartDragonfly is the provisioning action responsible for launching Dragonfly database containers with secure defaults, persistent volumes, optional TLS/SSL support, engine‑specific runtime flags, and predictable startup behavior. Dragonfly is a modern, high‑performance, Redis‑compatible in‑memory datastore designed for multi‑threaded workloads and extreme throughput.
 
 This page explains how StartDragonfly works, what it generates, and how it fits into the broader provisioning system.
