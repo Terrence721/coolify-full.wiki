@@ -97,3 +97,7 @@ Network configuration
 Log drain integration
 
 Resource limits (CPU, memory, swap)
+
+Commit History Note
+Early commits were made during the initial migration phase and may not include detailed messages.
+Recent commits follow a structured, descriptive commit message format to reflect ongoing modernization and engineering discipline.
